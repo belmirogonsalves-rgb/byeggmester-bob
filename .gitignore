@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# logs
+*.log
+dev.log
+dev.err.log
+
+# scraped reference material (source site copy — not part of the app)
+research/
+
+# local tooling
+.claude/
+
+# os / editor
+.DS_Store
+Thumbs.db
+*.local

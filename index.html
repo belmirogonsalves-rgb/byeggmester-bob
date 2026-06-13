@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#A92B2A" />
+  <meta name="description" content="Byggmester BOB — skråtakspesialisten i Stavanger. Takomlegging, takstein, skifer, metall og solceller. Bestill gratis befaring." />
+  <title>Byggmester BOB — Vi er best på tak</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600&family=Roboto+Slab:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- ░ PRELOADER ░ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__center">
+      <span class="roofmark" aria-hidden="true">
+        <svg viewBox="0 0 48 40"><path class="rm-peak" d="M5 28 L24 8 L43 28" /><path class="rm-base" d="M10 26 V36 H38 V26" /></svg>
+      </span>
+      <div class="preloader__word">BYGGMESTER&nbsp;<b>BOB</b></div>
+      <div class="preloader__bar"><span id="preloaderBar"></span></div>
+    </div>
+  </div>
+
+  <!-- ░ HEADER ░ -->
+  <header class="header" id="header">
+    <a class="header__logo" href="#top" aria-label="Byggmester BOB">
+      <img class="logo-red" src="brand/bob-logo.png" alt="Byggmester BOB" />
+      <img class="logo-white" src="brand/bob-logo-white.png" alt="Byggmester BOB" />
+    </a>
+    <nav class="header__nav" id="headerNav" aria-label="Hovedmeny"></nav>
+    <div class="header__actions">
+      <a class="header__phone" id="headerPhone" href="tel:+4751524300"></a>
+      <a class="btn btn--solid header__cta" href="#kontakt"><span></span></a>
+      <button class="burger" id="burger" aria-label="Meny" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <!-- ░ MOBILE MENU ░ -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav id="mobileNav"></nav>
+    <a class="btn btn--solid" href="#kontakt" id="mobileCta"></a>
+    <div class="mobile-menu__contact" id="mobileContact"></div>
+  </div>
+
+  <main>
+    <!-- ░ HERO ░ -->
+    <section class="hero" id="top">
+      <div class="hero__media">
+        <img src="wide/heroA.jpg" alt="Tak i kveldssol" id="heroImg" />
+        <div class="hero__scrim"></div>
+      </div>
+      <div class="hero__inner container">
+        <p class="eyebrow eyebrow--light" data-rise><span class="eyebrow__mark"></span>Skråtakspesialisten i Stavanger · siden 2010</p>
+        <h1 class="hero__title">
+          <span class="line"><span data-rise>Vi er best</span></span>
+          <span class="line"><span data-rise>på <em>tak</em>.</span></span>
+        </h1>
+        <p class="hero__sub" data-rise>Familiebedriften som legger over 300 tak i året — takstein, skifer, metall og solceller, utført av eget faglag. Trygghet, erfaring og kvalitet, fra første spiker til siste.</p>
+        <div class="hero__actions" data-rise>
+          <a class="btn btn--solid btn--lg" href="#kontakt"><span>Bestill gratis befaring</span><i class="btn__arrow"></i></a>
+          <a class="btn btn--ghost-light btn--lg" href="#prosjekter"><span>Se prosjektene</span></a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#tjenester" aria-label="Scroll ned"><span></span>Bla ned</a>
+    </section>
+
+    <!-- ░ STATS ░ -->
+    <section class="stats">
+      <div class="container stats__grid" id="statsGrid"></div>
+    </section>
+
+    <!-- ░ TJENESTER ░ -->
+    <section class="services section" id="tjenester">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow" data-reveal><span class="eyebrow__mark"></span>Hva vi gjør</p>
+          <h2 class="section__title" data-reveal>Tak fra A til Å — <em>av folk som kan tak</em></h2>
+          <p class="section__lead" data-reveal>Ett faglag, hele jobben. Vi tar hånd om alt fra riving og undertekking til stein, beslag og solceller.</p>
+        </header>
+        <div class="services__grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ░ MATERIALER ░ -->
+    <section class="materials section section--alt" id="materialer">
+      <div class="container">
+        <header class="section__head section__head--row">
+          <div>
+            <p class="eyebrow" data-reveal><span class="eyebrow__mark"></span>Takmaterialer</p>
+            <h2 class="section__title" data-reveal>Riktig materiale <em>for ditt hus</em></h2>
+          </div>
+          <p class="section__lead" data-reveal>Vi rådgir deg gjennom valget — fra det klassiske tegltaket til moderne metall og evigvarende skifer.</p>
+        </header>
+        <div class="materials__panel" data-reveal>
+          <div class="materials__tabs" id="materialTabs"></div>
+          <div class="materials__stage">
+            <div class="materials__media">
+              <img id="materialImg" src="" alt="" />
+              <span class="materials__badge" id="materialBadge"></span>
+            </div>
+            <div class="materials__copy">
+              <p class="materials__tagline" id="materialTagline"></p>
+              <h3 class="materials__name" id="materialName"></h3>
+              <p class="materials__text" id="materialText"></p>
+              <ul class="materials__spec" id="materialSpec"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░ PROSJEKTER — SPHERICAL GALLERY ░ -->
+    <section class="gallery-section" id="prosjekter">
+      <div class="gallery-section__head container">
+        <p class="eyebrow eyebrow--light" data-reveal><span class="eyebrow__mark"></span>Et utvalg tak vi har lagt</p>
+        <h2 class="section__title section__title--light" data-reveal>Gå inn i <em>prosjektkulen</em></h2>
+        <p class="section__lead section__lead--light" data-reveal>Dra for å sveive rundt — trykk på et tak for å se prosjektet. Ekte BOB-jobber fra hele Rogaland.</p>
+      </div>
+      <canvas id="gl" class="gallery-canvas"></canvas>
+      <div class="gallery-grain" aria-hidden="true"></div>
+      <div class="gallery-hud container">
+        <span class="gallery-hud__hint"><span class="gallery-hud__dot"></span>Dra for å utforske · trykk for å åpne</span>
+        <span class="gallery-hud__counter"><b id="hudIndex">01</b><i>/</i><span id="hudTotal">16</span></span>
+      </div>
+    </section>
+
+    <!-- ░ SOLCELLER ░ -->
+    <section class="solar section" id="solceller">
+      <div class="container solar__grid">
+        <div class="solar__copy">
+          <p class="eyebrow" data-reveal><span class="eyebrow__mark"></span>Solceller</p>
+          <h2 class="section__title" data-reveal>Strøm fra <em>ditt eget tak</em></h2>
+          <p class="section__lead" data-reveal>Hvem kjenner taket bedre enn takfolk? Vi monterer solceller integrert i taket — tett, pent og ferdig søkt på dagen.</p>
+          <ul class="solar__list" id="solarList" data-reveal></ul>
+          <a class="btn btn--solid" href="#kontakt" data-reveal><span>Be om solcelle-befaring</span><i class="btn__arrow"></i></a>
+        </div>
+        <div class="solar__media" data-reveal>
+          <img src="wide/solar.jpg" alt="Solceller på tak" />
+          <div class="solar__stat"><b>+30%</b><span>lavere strømregning*</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░ PROSESSEN ░ -->
+    <section class="process section section--dark">
+      <div class="container">
+        <header class="section__head">
+          <p class="eyebrow eyebrow--light" data-reveal><span class="eyebrow__mark"></span>Slik jobber vi</p>
+          <h2 class="section__title section__title--light" data-reveal>Fra befaring til <em>ferdig tak</em></h2>
+        </header>
+        <div class="process__track" id="processTrack"></div>
+      </div>
+    </section>
+
+    <!-- ░ OM OSS ░ -->
+    <section class="about section" id="om-oss">
+      <div class="container about__grid">
+        <div class="about__media" data-reveal>
+          <img src="wide/about.jpg" alt="Byggmester BOB på jobb" />
+          <div class="about__plaque"><b>Siden 2010</b><span>Familieeid i Stavanger</span></div>
+        </div>
+        <div class="about__copy">
+          <p class="eyebrow" data-reveal><span class="eyebrow__mark"></span>Om oss</p>
+          <h2 class="section__title" data-reveal>En familiebedrift <em>som tar tak</em></h2>
+          <p class="about__text" data-reveal>Byggmester BOB startet i 2010 med en enkel idé: at et tak skal legges av folk som virkelig kan tak. I dag er vi 33 fagfolk som legger over 300 tak i året over hele Rogaland — fra eneboliger på Jæren til næringsbygg på Forus.</p>
+          <p class="about__text" data-reveal>Vi er skråtakspesialister, og vi gjør hele jobben med eget faglag. Det gir deg én å forholde deg til, full kontroll på kvaliteten — og et tak som står i generasjoner.</p>
+          <ul class="about__values" id="aboutValues" data-reveal></ul>
+        </div>
+      </div>
+
+      <div class="container team">
+        <header class="section__head section__head--center">
+          <p class="eyebrow" data-reveal><span class="eyebrow__mark"></span>Administrasjonen</p>
+          <h3 class="team__title" data-reveal>Menneskene bak taket</h3>
+        </header>
+        <div class="team__grid" id="teamGrid"></div>
+      </div>
+    </section>
+
+    <!-- ░ TILBAKEMELDINGER ░ -->
+    <section class="reviews section section--alt">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <p class="eyebrow" data-reveal><span class="eyebrow__mark"></span>Tilbakemeldinger</p>
+          <h2 class="section__title" data-reveal>Folk som <em>anbefaler oss videre</em></h2>
+          <p class="section__lead section__lead--center" data-reveal>5,0 i snitt på Mittanbud og Google. Her er noen av dem.</p>
+        </header>
+        <div class="reviews__grid" id="reviewsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ░ KONTAKT ░ -->
+    <section class="contact section section--dark" id="kontakt">
+      <div class="contact__bg"><img src="wide/cta.jpg" alt="" /></div>
+      <div class="container contact__grid">
+        <div class="contact__copy">
+          <p class="eyebrow eyebrow--light" data-reveal><span class="eyebrow__mark"></span>Gratis & uforpliktende</p>
+          <h2 class="section__title section__title--light" data-reveal>Bestill <em>gratis befaring</em></h2>
+          <p class="section__lead section__lead--light" data-reveal>Vi kommer hjem til deg, vurderer taket og gir deg et tilbud — helt uten kostnad. Fyll ut, så ringer vi deg.</p>
+          <ul class="contact__details" id="contactDetails" data-reveal></ul>
+        </div>
+        <form class="contact__form" id="befaringForm" data-reveal novalidate>
+          <div class="field"><label for="f-name">Navn</label><input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Ditt navn" /></div>
+          <div class="field"><label for="f-phone">Telefon</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required placeholder="Ditt telefonnummer" /></div>
+          <div class="field"><label for="f-address">Adresse</label><input id="f-address" name="address" type="text" autocomplete="street-address" placeholder="Hvor står taket?" /></div>
+          <div class="field"><label for="f-msg">Om taket</label><textarea id="f-msg" name="message" rows="3" placeholder="Hva gjelder det? (valgfritt)"></textarea></div>
+          <button class="btn btn--solid btn--block" type="submit"><span>Send forespørsel</span><i class="btn__arrow"></i></button>
+          <p class="contact__note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ░ FOOTER ░ -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <img src="brand/bob-logo-white.png" alt="Byggmester BOB" />
+        <p>Skråtakspesialisten i Stavanger. Vi er best på tak — og det har vi vært siden 2010.</p>
+      </div>
+      <nav class="footer__nav" id="footerNav" aria-label="Bunnmeny"></nav>
+      <div class="footer__contact" id="footerContact"></div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Byggmester BOB AS</span>
+      <span class="footer__credit">Redesign-konsept · GSAP · Three.js</span>
+    </div>
+  </footer>
+
+  <!-- ░ PROJECT DETAIL OVERLAY ░ -->
+  <section class="detail" id="detail" aria-hidden="true">
+    <div class="detail__bg"><img id="detailBg" alt="" /></div>
+    <div class="detail__scrim"></div>
+    <button class="detail__close" id="detailClose" type="button" aria-label="Lukk"><i></i><span>Tilbake til kulen</span></button>
+    <div class="detail__inner">
+      <span class="detail__tag" id="detailTag"></span>
+      <h2 class="detail__title" id="detailTitle"></h2>
+      <div class="detail__meta">
+        <span><b>Sted</b><em id="detailLoc"></em></span>
+        <span><b>År</b><em id="detailYear"></em></span>
+        <span><b>Materiale</b><em id="detailMat"></em></span>
+      </div>
+      <p class="detail__lead" id="detailLead"></p>
+      <div class="detail__cols">
+        <div class="detail__media"><img id="detailImg" alt="" /></div>
+        <div class="detail__copy">
+          <p id="detailDesc"></p>
+          <ul class="detail__specs" id="detailSpecs"></ul>
+          <div class="detail__actions">
+            <a class="btn btn--solid" href="#kontakt" id="detailCta"><span>Få et lignende tak</span><i class="btn__arrow"></i></a>
+            <button class="btn btn--ghost" id="detailNext" type="button"><span>Neste prosjekt</span><i class="btn__arrow"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
